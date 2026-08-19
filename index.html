@@ -15,6 +15,12 @@
             --accent: #ffff00;
         }
 
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
         body {
             margin: 0;
             padding: 0;
@@ -72,6 +78,7 @@
 
         /* Container & Typography */
         .container {
+            width: calc(100% - 24px);
             max-width: 800px;
             padding: 20px;
             background: rgba(0, 0, 0, 0.7);
@@ -136,6 +143,7 @@
             color: var(--bg-color);
             padding: 15px 20px;
             font-size: 14px;
+            line-height: 1.5;
             width: 80%;
             max-width: 300px;
             text-transform: uppercase;
@@ -193,6 +201,62 @@
                 flex-wrap: wrap;
             }
             .btn { width: auto; }
+        }
+
+        @media (max-width: 599px) {
+            body {
+                justify-content: flex-start;
+                padding: 12px 0;
+            }
+
+            .container {
+                margin: 0 12px;
+                padding: 16px 12px 20px;
+                box-shadow: 5px 5px 0 var(--secondary);
+            }
+
+            h1 {
+                font-size: clamp(16px, 5.5vw, 24px);
+                line-height: 1.6;
+                text-shadow: 3px 3px 0 #ff0000;
+            }
+
+            .blink-text {
+                font-size: 10px;
+                line-height: 1.8;
+                margin-bottom: 24px;
+            }
+
+            .mission-box {
+                padding: 14px 10px;
+                margin-bottom: 24px;
+            }
+
+            .mission-box h2 {
+                font-size: 11px;
+                line-height: 1.8;
+            }
+
+            .mission-box p {
+                font-size: 9px;
+                line-height: 2;
+            }
+
+            .social-links {
+                gap: 12px;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 280px;
+                padding: 13px 10px;
+                font-size: 10px;
+            }
+
+            .alien {
+                font-size: 24px;
+                margin-top: 24px;
+            }
         }
     </style>
 </head>
